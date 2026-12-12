@@ -2,6 +2,8 @@
 
 > 山河似局，古今为弈。
 
+[在线体验](https://ximatai.github.io/shanheyi/) · [下载离线版与配乐视频](https://github.com/ximatai/shanheyi/releases/tag/v0.5.0) · [English](README.en.md)
+
 山河弈是一个在浏览器里播放历史战役的地图动画引擎。用 JSON 编排行军路线、部队编组、主将动作和章节解说。一份剧本可以生成离线互动页面，也可以导出带章节的视频和独立字幕。项目提供两分钟的《官渡之战》及其原创配乐，初次创作可从 12 秒的《白马前奏》开始。
 
 ![官渡之战第 41 秒，关羽和颜良离开各自的队列，主将与本部同时在地图上可见](docs/images/baima.jpg)
@@ -67,6 +69,6 @@ npm run dev -- --story data/my-story.json --out dist/my-story.html
 - [引擎结构与数据流](docs/开发指南.md) · [浏览器测试和视频导出](docs/开发指南.md#浏览器测试和视频导出)
 - [贡献指南](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) · [数据与素材署名](NOTICE.md)
 
-## 许可状态
+## 许可与署名
 
-项目尚在开源准备阶段，源码和原创内容的许可证待定。第三方数据的来源与适用条款见 [NOTICE.md](NOTICE.md)。
+© 2026 Ximatai。引擎、工具及合成器代码采用 [MIT](LICENSE)。原创剧本、文档、乐谱、配乐和影片中的原创内容采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)，允许商用和改编，请保留署名、许可链接并说明修改。第三方数据、各文件的适用范围及署名示例见 [NOTICE.md](NOTICE.md)。

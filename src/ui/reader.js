@@ -1,3 +1,4 @@
+import pkg from '../../package.json' with { type: 'json' }
 import { brand, motto } from '../brand.js'
 import { escape, indexText } from './dom.js'
 import { icon } from './glyphs.js'
@@ -21,9 +22,11 @@ function about(model) {
     <p>剧本按史事先后压缩时间。月份沿用农历，史书未详的走位、兵种和行程由创作设定。比例尺只适用于地表，人物与城楼按辨识需要放大。</p>
     <p>地貌以现代高程为底。古黄河、地点、林丛、田畴和营地均为示意，不能用于遗址定位。地名和部队共享同一张底图，放大只改变视野。</p>
     <h3>资料与版本</h3>
-    <p>${brand} 0.4.1　·　${escape(model.title)}　·　${model.chapters.length} 章 ${model.beats.length} 段</p>
-    <p>本地离线版。外链只会在点开时联网。各章均列出取材篇目和演绎说明。</p>
-    <div class="sources"><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer noopener">Mapzen Terrain Tiles · 现代高程 ${icon('external', 13)}</a><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer noopener">Mapzen / NASA SRTM 数据署名及许可 ${icon('external', 13)}</a></div>
+    <p>${brand} ${pkg.version}　·　${escape(model.title)}　·　${model.chapters.length} 章 ${model.beats.length} 段</p>
+    <p>页面可离线保存。各章均列出取材篇目和演绎说明。</p>
+    <p>© 2026 Ximatai · 引擎 MIT · 原创内容 CC BY 4.0。现代高程来自 Mapzen，SRTM 与 GMTED2010 数据由美国地质调查局提供，ETOPO1 来自 NOAA，经过重采样、晕渲和设色。</p>
+    <p><a href="https://github.com/ximatai/shanheyi/blob/main/NOTICE.md" target="_blank" rel="noreferrer noopener">项目与署名</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer noopener">CC BY 4.0</a></p>
+    <div class="sources"><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noreferrer noopener">Mapzen Terrain Tiles · 现代高程 ${icon('external', 13)}</a><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer noopener">Mapzen 数据署名及许可 ${icon('external', 13)}</a></div>
   </article>`
 }
 function help() {

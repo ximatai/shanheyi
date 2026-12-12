@@ -46,7 +46,7 @@ function rebuild() {
 // Poll a small source tree so the command also works on volumes without
 // filesystem events. Never scan outputs, dependencies, or the tile cache.
 function snapshot() {
-  const files = new Set()
+  const files = new Set(['package.json', 'LICENSE'].map((name) => resolve(root, name)))
   for (const dir of ['src', 'data', 'assets', 'tools']) {
     const base = resolve(root, dir)
     for (const name of readdirSync(base, { recursive: true })) {

@@ -1,6 +1,6 @@
 {
   "name": "shanheyi",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -22,5 +22,5 @@
     "prettier": "3.10.1"
   },
   "description": "山河弈 · A script-driven historical map animation engine with offline HTML and video export",
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

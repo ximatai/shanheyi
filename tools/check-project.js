@@ -13,6 +13,8 @@ for (const [story, page] of [
   ['baima', 'baima'],
 ]) {
   const output = await read('dist/' + page + '.html')
+  assert.ok(output.includes((await read('LICENSE')).trim()) && output.includes('CC BY 4.0'))
+  assert.ok(output.includes((await json('package.json')).version))
   const data = output.match(/<script[^>]+id="scenario"[^>]*>([\s\S]*?)<\/script>/)
   assert.ok(data, 'Missing embedded scenario in ' + page)
   const model = JSON.parse(data[1])

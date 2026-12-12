@@ -39,7 +39,14 @@ const [js, css, base] = await Promise.all([
   bundle('src/ui/theme.css'),
   file('src/shell.html'),
 ])
-const tokens = { DATA: data, TERRAIN: terrain, JS: js, CSS: css }
+const license = [
+  (await file('LICENSE')).toString().trim(),
+  'Original scenarios, annotations and artwork © 2026 Ximatai · CC BY 4.0',
+  'https://creativecommons.org/licenses/by/4.0/',
+  'https://github.com/ximatai/shanheyi · Shanheyi',
+  'Mapzen Terrain Tiles (AWS Open Data, 2026-12-12). SRTM and GMTED2010 data courtesy of the U.S. Geological Survey. ETOPO1 courtesy of NOAA, National Geophysical Data Center. Resampled, shaded and colorized.',
+].join('\n')
+const tokens = { LICENSE: license, DATA: data, TERRAIN: terrain, JS: js, CSS: css }
 const page = base.toString().replace(/\{\{(\w+)\}\}/g, (_, key) => {
   if (!Object.hasOwn(tokens, key)) throw new Error('未知模板字段 ' + key)
   return tokens[key]
