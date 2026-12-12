@@ -1,0 +1,45 @@
+# Generated pages, exports and test results
+/dist/
+/coverage/
+/playwright-report/
+/test-results/
+*.mp4
+*.mov
+*.webm
+*.log
+
+# Development dependencies and local terrain tiles
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+/tiles/
+.npm/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Machine-specific settings and private material
+.npmrc
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.bak
+*.swp
+
+# Local renders and distribution archives
+*.wav
+*.mid
+*.midi
+*.zip
+*.tar.gz

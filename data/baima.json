@@ -1,0 +1,100 @@
+{
+  "id": "baima-example",
+  "title": "白马前奏",
+  "era": "东汉 · 建安五年",
+  "year": "公元 200 年",
+  "duration": 12,
+  "map": "central-plains",
+  "factions": [
+    { "id": "south", "title": "曹操军", "color": "#aa3823" },
+    { "id": "north", "title": "袁绍军", "color": "#244f69" }
+  ],
+  "people": [
+    {
+      "id": "first",
+      "name": "关羽",
+      "flag": "关",
+      "note": "白马解围时随曹操出征。本段只表现他骑马离队的情形。"
+    },
+    { "id": "second", "name": "颜良", "flag": "颜", "note": "袁绍部将。画中方阵代表其所部。" }
+  ],
+  "chapters": [
+    {
+      "id": "approach",
+      "title": "白马城外",
+      "start": 0,
+      "date": "四月",
+      "places": ["白马"],
+      "beats": [
+        { "at": 0, "title": "两军在望", "body": "白马城外，关羽与颜良两部进入同一视野。" },
+        { "at": 5, "title": "主将离队", "body": "关羽策马而出，关字旗仍留在本队。" }
+      ],
+      "summary": "以白马为例，展示地图缩放和主将离队。",
+      "note": "本例只展示两支部队。具体走位、兵种和相对规模仅为示意。",
+      "refs": ["guan", "wudi"]
+    }
+  ],
+  "shots": [
+    [0, 114.74, 35.5, 850],
+    [5, 114.785, 35.495, 3410],
+    [12, 114.81, 35.493, 4700]
+  ],
+  "light": [[0, 0]],
+  "groups": [
+    {
+      "id": "vanguard",
+      "person": "first",
+      "faction": "south",
+      "kind": "rider",
+      "weight": 24,
+      "start": 0,
+      "end": 12,
+      "track": [
+        [0, 114.62, 35.44],
+        [5, 114.747, 35.452],
+        [12, 114.76, 35.456]
+      ]
+    },
+    {
+      "id": "main",
+      "person": "second",
+      "faction": "north",
+      "kind": "foot",
+      "weight": 72,
+      "start": 0,
+      "end": 12,
+      "track": [
+        [0, 114.888, 35.51],
+        [6, 114.868, 35.495]
+      ]
+    }
+  ],
+  "leaders": [
+    {
+      "person": "first",
+      "start": 4,
+      "end": 12,
+      "focus": [6.8, 12],
+      "escort": 1,
+      "track": [
+        [4, 114.736, 35.451],
+        [7, 114.777, 35.465],
+        [12, 114.824, 35.482]
+      ]
+    }
+  ],
+  "features": [],
+  "presets": [{ "title": "主将离队", "time": 4, "end": 11.5 }],
+  "sources": [
+    {
+      "id": "guan",
+      "title": "《三国志》卷三十六 · 关羽传",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷36"
+    },
+    {
+      "id": "wudi",
+      "title": "《三国志》卷一 · 武帝纪",
+      "url": "https://zh.wikisource.org/wiki/三國志/卷01"
+    }
+  ]
+}

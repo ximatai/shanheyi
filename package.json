@@ -1,0 +1,26 @@
+{
+  "name": "shanheyi",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/watch.js",
+    "build": "node tools/build.js",
+    "example": "node tools/build.js --story data/baima.json --out dist/baima.html",
+    "check:identity": "node tools/check-identity.js",
+    "test": "node --test",
+    "check": "npm run format:check && npm test && npm run build && npm run example && node tools/check-project.js",
+    "format": "prettier --write \"src/**/*.{css,js}\" \"tools/*.js\" \"tests/*.js\" \"data/*.json\" \"music/*.js\"",
+    "format:check": "prettier --check \"src/**/*.{css,js}\" \"tools/*.js\" \"tests/*.js\" \"data/*.json\" \"music/*.js\"",
+    "score": "node music/render.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "prettier": "3.10.1"
+  },
+  "description": "山河弈 · A script-driven historical map animation engine with offline HTML and video export",
+  "license": "UNLICENSED"
+}

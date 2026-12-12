@@ -1,0 +1,710 @@
+@media (max-width: 1230px) {
+  #app {
+    --pad: 18px;
+    --sideWidth: 292px;
+  }
+  footer {
+    gap: 15px;
+  }
+  #chapters button {
+    font-size: 13px;
+    gap: 4px;
+  }
+  #chapters b {
+    font-size: 11px;
+  }
+  .play-options {
+    gap: 1px;
+  }
+  #transport {
+    gap: 2px;
+  }
+  #play {
+    width: 44px;
+    height: 44px;
+  }
+  .times {
+    display: grid;
+    text-align: center;
+    gap: 4px;
+  }
+  .times span {
+    display: none;
+  }
+  .times time {
+    font-size: 13px;
+  }
+  .tip {
+    font-size: 11.5px;
+  }
+}
+@media (max-height: 840px) {
+  #app {
+    --top: 57px;
+    --bottom: 88px;
+  }
+  #story {
+    padding-top: 16px;
+    padding-bottom: 10px;
+  }
+  #chapterTitle {
+    font-size: 29px;
+  }
+  .titles {
+    margin: 5px 0 7px;
+  }
+  #body {
+    font-size: 15px;
+    line-height: 1.68;
+    min-height: 5.04em;
+  }
+  #cues {
+    margin-top: 2px;
+    height: 18px;
+  }
+  #roster {
+    padding-top: 12px;
+  }
+  .roster-head {
+    margin-bottom: 3px;
+  }
+  .unit {
+    height: clamp(30px, 4.15vh, 35px);
+  }
+  .team {
+    height: 27px;
+  }
+  .army + .army {
+    margin-top: 4px;
+  }
+  .tip {
+    padding: 10px 0;
+  }
+  .brand b {
+    font-size: 24px;
+  }
+  .seal {
+    width: 35px;
+    height: 35px;
+  }
+}
+@media (max-height: 720px) {
+  #app {
+    --top: 50px;
+    --bottom: 77px;
+  }
+  #story {
+    padding-top: 9px;
+    padding-bottom: 6px;
+  }
+  .titles {
+    margin: 2px 0 5px;
+  }
+  #body {
+    font-size: 14px;
+    line-height: 1.63;
+    min-height: 4.89em;
+  }
+  #chapterTitle {
+    font-size: 26px;
+  }
+  #cues {
+    height: 13px;
+  }
+  #roster {
+    padding-top: 8px;
+  }
+  .roster-head h3 {
+    font-size: 16px;
+  }
+  .team {
+    height: 23px;
+  }
+  .unit {
+    height: 28px;
+  }
+  .unit .name {
+    font-size: 15px;
+  }
+  .kind img {
+    width: 25px;
+  }
+  .tip {
+    padding: 6px 0;
+  }
+}
+@media (max-height: 650px) and (min-width: 896px) {
+  .tip {
+    display: none;
+  }
+  #side {
+    overflow-y: auto;
+  }
+  #roster {
+    flex: none;
+    padding-bottom: 10px;
+  }
+  #groups {
+    overflow: visible;
+  }
+}
+@media (max-width: 1060px) {
+  #app {
+    --sideWidth: 270px;
+    --pad: 16px;
+  }
+  #chapters b {
+    display: none;
+  }
+  .epoch {
+    font-size: 12px;
+    margin-left: 14px;
+  }
+  .tools {
+    gap: 2px;
+  }
+  .tools i {
+    margin-inline: 3px;
+  }
+  .tools button {
+    padding: 0 8px;
+  }
+  #chapterTitle {
+    font-size: 26px;
+  }
+  #storyNote {
+    font-size: 11px;
+  }
+  .unit .name {
+    font-size: 15px;
+  }
+  .roster-head h3 {
+    font-size: 16px;
+  }
+  #groups {
+    padding: 0 4px;
+    margin: 0 -4px;
+  }
+  .unit {
+    width: calc(100% + 8px);
+    padding: 0 4px;
+    margin: 0 -4px;
+  }
+}
+@media (max-width: 895px), (max-height: 559px) {
+  #app {
+    --top: 51px;
+    --bottom: 84px;
+    --pad: 14px;
+    --sideWidth: 292px;
+  }
+  .brand {
+    gap: 8px;
+    padding-right: 14px;
+  }
+  .brand b {
+    font-size: 21px;
+  }
+  .seal {
+    width: 31px;
+    height: 31px;
+  }
+  h1 {
+    font-size: 18px;
+    margin-left: 15px;
+  }
+  .epoch,
+  .tools span,
+  .tools i {
+    display: none;
+  }
+  .tools button {
+    width: 36px;
+    height: 38px;
+    padding: 0;
+  }
+  #side,
+  #app.collapsed #side {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    display: none;
+    z-index: 9;
+    max-height: 100%;
+    overflow: auto;
+  }
+  #app.drawer #side {
+    display: flex;
+  }
+  #story {
+    padding: 14px 18px 8px;
+  }
+  #chapterTitle {
+    font-size: 24px;
+  }
+  #body {
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 0;
+  }
+  #roster {
+    flex: none;
+    margin: 0 18px;
+    padding-top: 10px;
+  }
+  .unit {
+    height: 35px;
+  }
+  #closeRoster {
+    display: flex;
+    margin-left: auto;
+    height: 28px;
+    width: 28px;
+  }
+  #groups {
+    overflow: visible;
+  }
+  .tip {
+    padding: 12px 0;
+  }
+  #observer {
+    left: 12px;
+    top: 12px;
+  }
+  #clipTag {
+    left: 153px;
+    top: 12px;
+  }
+  #zoom {
+    bottom: 15px;
+    right: 13px;
+  }
+  #ruler {
+    left: 15px;
+    bottom: 16px;
+  }
+  .compass {
+    top: 12px;
+    right: 12px;
+    width: 52px;
+  }
+  #locator {
+    width: 110px;
+    bottom: 58px;
+    left: 15px;
+  }
+  footer {
+    gap: 11px;
+  }
+  #chapters button {
+    font-size: 12px;
+    justify-content: center;
+    flex: 1;
+  }
+  #transport {
+    gap: 2px;
+  }
+  #play {
+    width: 40px;
+    height: 40px;
+  }
+  .play-options button {
+    padding: 0 5px;
+  }
+  #clips > svg:last-child,
+  #rate > svg:last-child {
+    display: none;
+  }
+  #rate {
+    min-width: 40px;
+  }
+}
+@media (max-width: 775px) {
+  #app {
+    --bottom: 105px;
+  }
+  footer {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: 44px 48px;
+    gap: 0 14px;
+    padding: 5px var(--pad);
+  }
+  #journey {
+    grid-area: 1/1/2/4;
+    display: flex;
+    flex-direction: column;
+  }
+  #chapters {
+    order: -1;
+    padding: 0;
+  }
+  #chapters button {
+    height: 20px;
+    font-size: 12px;
+  }
+  .rail {
+    height: 24px;
+  }
+  #track {
+    height: 4px;
+  }
+  #track .head {
+    width: 11px;
+    height: 11px;
+  }
+  #transport {
+    grid-area: 2/1/3/2;
+    gap: 6px;
+  }
+  #play {
+    height: 35px;
+    width: 35px;
+  }
+  #play svg {
+    width: 20px;
+  }
+  #prev,
+  #next {
+    width: 25px;
+  }
+  .times {
+    display: flex;
+    grid-area: 2/2/3/3;
+    gap: 5px;
+  }
+  .times span {
+    display: inline;
+  }
+  .play-options {
+    grid-area: 2/3/3/4;
+    gap: 4px;
+  }
+  .play-options button {
+    height: 33px;
+    font-size: 13px;
+  }
+  #clips {
+    padding: 0 8px;
+  }
+  #rate {
+    min-width: 45px;
+  }
+}
+@media (max-width: 895px) and (orientation: portrait) {
+  #app {
+    --pad: 15px;
+  }
+  main {
+    flex-direction: column-reverse;
+  }
+  #side,
+  #app.collapsed #side,
+  #app.drawer #side {
+    width: 100%;
+    position: static;
+    display: block;
+    max-height: none;
+    overflow: visible;
+    z-index: auto;
+    flex: none;
+    border-top: 1px solid #b59a6e;
+    border-right: none;
+  }
+  #story {
+    padding: 9px var(--pad) 5px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 'titles top' 'copy copy' 'beats beats';
+    gap: 4px 7px;
+    position: relative;
+  }
+  #roster {
+    display: none;
+  }
+  #app.drawer #roster {
+    display: flex;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    max-height: min(510px, 90%);
+    overflow: auto;
+    background: var(--paper);
+    z-index: 10;
+    margin: 0;
+    padding: 12px 20px 10px;
+    box-shadow: 0 -6px 22px #1b302842;
+    border-radius: 12px 12px 0 0;
+  }
+  .titles {
+    grid-area: titles;
+    gap: 9px;
+    margin: 0;
+  }
+  #chapterTitle {
+    font-size: 22px;
+  }
+  #cueTitle {
+    font-size: 12px;
+    padding: 2px 6px;
+  }
+  .chapter-small {
+    grid-area: top;
+    justify-content: flex-end;
+    gap: 7px;
+    font-size: 12px;
+  }
+  #storyNote {
+    margin: 0;
+    width: 24px;
+  }
+  #storyNote svg {
+    width: 18px;
+    height: 18px;
+  }
+  #storyNote span {
+    display: none;
+  }
+  #body {
+    grid-area: copy;
+    min-height: 3.25em;
+    line-height: 1.62;
+  }
+  #cues {
+    grid-area: beats;
+    margin: 0;
+    height: 16px;
+  }
+  #mobileRoster {
+    display: inline-flex;
+    font-size: 12px;
+    color: #785832;
+    gap: 3px;
+    padding: 2px 5px;
+  }
+  #mobileRoster b {
+    font-weight: 600;
+  }
+  #groups {
+    overflow: auto;
+  }
+  #roster .unit {
+    height: 39px;
+  }
+  .keys {
+    grid-template-columns: 1fr;
+  }
+  #readerBody {
+    padding: 17px 20px;
+  }
+  .reader-top {
+    padding: 12px 18px;
+  }
+  .entry p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 540px) {
+  .brand {
+    gap: 6px;
+    padding-right: 10px;
+  }
+  .brand b {
+    font-size: 18px;
+    letter-spacing: 0.08em;
+  }
+  .seal {
+    width: 29px;
+    height: 29px;
+  }
+  h1 {
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    margin-left: 11px;
+  }
+  .tools {
+    gap: 0;
+  }
+  .tools button {
+    width: 32px;
+  }
+  #observer button {
+    height: 32px;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+  #clipTag {
+    left: 136px;
+  }
+  #clipTag span {
+    font-size: 12px;
+  }
+  #clipTag button {
+    height: 32px;
+    padding: 0 7px;
+  }
+  #ruler {
+    font-size: 11px;
+  }
+  .compass {
+    width: 43px;
+  }
+  #zoom button {
+    width: 35px;
+    height: 35px;
+  }
+  #zoom svg {
+    width: 17px;
+    height: 17px;
+  }
+  #following {
+    bottom: 14px;
+  }
+  #personInfo,
+  #unfollow {
+    padding: 0 7px;
+  }
+  #locator {
+    width: 84px;
+  }
+  .chapter-small i,
+  .chapter-small b {
+    display: none;
+  }
+  .chapter-small {
+    font-size: 11px;
+    gap: 3px;
+  }
+  #chapters button {
+    font-size: 11px;
+  }
+  #reader {
+    max-height: 88dvh;
+  }
+}
+@media (max-width: 375px) {
+  #app {
+    --pad: 10px;
+  }
+  .brand b {
+    display: none;
+  }
+  .tools button {
+    width: 33px;
+  }
+  #mobileRoster b {
+    display: none;
+  }
+  #chapters button {
+    font-size: 10.5px;
+  }
+  #chapterTitle {
+    font-size: 19px;
+  }
+  .titles {
+    gap: 5px;
+  }
+  #transport {
+    gap: 3px;
+  }
+  footer {
+    column-gap: 6px;
+  }
+  .times time {
+    font-size: 12px;
+  }
+  .times {
+    gap: 2px;
+  }
+  .play-options button {
+    gap: 3px;
+  }
+  #clips {
+    padding: 0 5px;
+  }
+  #body {
+    font-size: 13px;
+  }
+}
+@media (max-height: 559px) and (orientation: landscape) {
+  #app {
+    --top: 42px;
+    --bottom: 68px;
+  }
+  footer {
+    display: flex;
+    gap: 11px;
+  }
+  #journey {
+    display: block;
+  }
+  .times {
+    display: grid;
+  }
+  .times span,
+  #clips span,
+  #chapters b {
+    display: none;
+  }
+  .play-options button {
+    padding: 0 4px;
+  }
+  #clips {
+    width: 32px;
+  }
+  #chapters button {
+    font-size: 11px;
+    flex: 1;
+  }
+  .rail {
+    height: 24px;
+  }
+  #chapters button {
+    height: 22px;
+  }
+  #transport {
+    gap: 2px;
+  }
+  #play {
+    width: 34px;
+    height: 34px;
+  }
+  #observer {
+    top: 8px;
+    left: 8px;
+  }
+  #observer button {
+    height: 30px;
+  }
+  .compass {
+    width: 38px;
+    top: 5px;
+  }
+  #zoom {
+    bottom: 8px;
+  }
+  #zoom button {
+    height: 29px;
+    width: 32px;
+  }
+  #following {
+    bottom: 9px;
+  }
+  #ruler {
+    bottom: 8px;
+    font-size: 11px;
+  }
+  #clipTag {
+    top: 8px;
+  }
+}
+@media (max-height: 559px) and (orientation: landscape) and (max-width: 670px) {
+  #chapters button span {
+    display: none;
+  }
+  #chapters b {
+    display: inline;
+  }
+}
